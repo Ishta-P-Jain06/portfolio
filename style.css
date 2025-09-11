@@ -1,0 +1,65 @@
+body,
+h1,
+h2,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: arial, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+main {
+    padding: 2 rem;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+}
+
+.photo {
+    flex: 1;
+    padding: 0 0 10PX rgba(0, 0, 0, 0.2);
+    display: inline;
+    padding-left: 150px;
+    padding-top: 50px;
+    align-items: center;
+    align-content: center;
+}
+
+.bio {
+    flex: 2;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #333;
+    color: #fff;
+    margin-top: auto;
+}
+
+@media screen and (max-width: 768px) {
+    .profile {
+        flex-direction: column;
+    }
+}
+
+img {
+    height: 170px;
+    width: 170px;
+    border-radius: 50%;
+}
